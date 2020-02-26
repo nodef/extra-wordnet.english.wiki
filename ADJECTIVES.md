@@ -1,5 +1,5 @@
 Adjective data of [English WordNet] as [Map].
-> Other formats: [min], [nogloss], [nogloss.min].
+> Formats: [default], [min], [nogloss], [nogloss.min].
 
 ```javascript
 const ADJECTIVES = require('@extra-wordnet.english/adjectives');
@@ -86,6 +86,7 @@ ADJECTIVES.get(3167317);
 
 [English WordNet]: https://https://www.npmjs.com/package/extra-wordnet.english
 [Map]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map
+[default]: https://www.npmjs.com/package/@extra-wordnet.english/adjectives
 [min]: https://www.npmjs.com/package/@extra-wordnet.english/adjectives.min
 [nogloss]: https://www.npmjs.com/package/@extra-wordnet.english/adjectives.nogloss
 [nogloss.min]: https://www.npmjs.com/package/@extra-wordnet.english/adjectives.nogloss.min
