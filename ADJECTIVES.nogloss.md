@@ -1,9 +1,9 @@
-Adjective data of [English WordNet] as [Map].
+Adjective data of [English WordNet] as [Map] (no gloss).
 > Formats: [default], [min], [nogloss], [nogloss.min].
 
 ```javascript
-const ADJECTIVES = require('@extra-wordnet.english/adjectives');
-// Map {synset_offset => {lex_filenum, ss_type, w_cnt, words, p_cnt, pointers, gloss}}
+const ADJECTIVES = require('@extra-wordnet.english/adjectives.nogloss');
+// Map {synset_offset => {lex_filenum, ss_type, w_cnt, words, p_cnt, pointers}}
 // {words: {word, lex_id}}
 // {pointers: {pointer_symbol, synset_offset, pos, source, target}}
 
