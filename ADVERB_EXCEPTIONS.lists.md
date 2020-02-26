@@ -1,5 +1,5 @@
 Adverb exceptions of [English WordNet] as [Lists].
-> Formats: [default], [min].
+> Formats: [default], [min], [lists], [lists.min].
 
 ```javascript
 const ADVERB_EXCEPTIONS = require('@extra-wordnet.english/adverb-exceptions.lists');
