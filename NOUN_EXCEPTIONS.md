@@ -26,4 +26,6 @@ NOUN_EXCEPTIONS.get('figs.');
 [Map]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map
 [default]: https://www.npmjs.com/package/@extra-wordnet.english/noun-exceptions
 [min]: https://www.npmjs.com/package/@extra-wordnet.english/noun-exceptions.min
+[lists]: https://www.npmjs.com/package/@extra-wordnet.english/noun-exceptions.lists
+[lists.min]: https://www.npmjs.com/package/@extra-wordnet.english/noun-exceptions.lists.min
 [WordNet]: https://wordnet.princeton.edu/wordnet/
