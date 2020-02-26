@@ -1,5 +1,5 @@
 Verb exceptions of [English WordNet] as [Lists].
-> Formats: [default], [min].
+> Formats: [default], [min], [lists], [lists.min].
 
 ```javascript
 const VERB_EXCEPTIONS = require('@extra-wordnet.english/verb-exceptions.lists');
