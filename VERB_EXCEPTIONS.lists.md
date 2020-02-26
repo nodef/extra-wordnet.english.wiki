@@ -26,4 +26,6 @@ console.log(VERB_EXCEPTIONS[0][39], '->', VERB_EXCEPTIONS[1][39]);
 [Lists]: https://www.npmjs.com/package/@extra-lists/is
 [default]: https://www.npmjs.com/package/@extra-wordnet.english/verb-exceptions.lists
 [min]: https://www.npmjs.com/package/@extra-wordnet.english/verb-exceptions.lists.min
+[lists]: https://www.npmjs.com/package/@extra-wordnet.english/verb-exceptions.lists
+[lists.min]: https://www.npmjs.com/package/@extra-wordnet.english/verb-exceptions.lists.min
 [WordNet]: https://wordnet.princeton.edu/wordnet/
