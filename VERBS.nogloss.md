@@ -2,7 +2,7 @@ Verb data of [English WordNet] as [Map] (no gloss).
 > Formats: [default], [min], [nogloss], [nogloss.min].
 
 ```javascript
-const VERBS = require('@extra-wordnet.english/verbs');
+const VERBS = require('@extra-wordnet.english/verbs.nogloss');
 // Map {synset_offset => {lex_filenum, ss_type, w_cnt, words, p_cnt, pointers, f_cnt, frames}}
 // {words: {word, lex_id}}
 // {pointers: {pointer_symbol, synset_offset, pos, source, target}}
