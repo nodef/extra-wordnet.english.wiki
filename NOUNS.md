@@ -1,5 +1,5 @@
 Noun data of [English WordNet] as [Map].
-> Other formats: [min], [nogloss], [nogloss.min].
+> Formats: [default], [min], [nogloss], [nogloss.min].
 
 ```javascript
 const NOUNS = require('@extra-wordnet.english/nouns');
@@ -111,6 +111,7 @@ NOUNS.get(15325294);
 
 [English WordNet]: https://https://www.npmjs.com/package/extra-wordnet.english
 [Map]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map
+[default]: https://www.npmjs.com/package/@extra-wordnet.english/nouns
 [min]: https://www.npmjs.com/package/@extra-wordnet.english/nouns.min
 [nogloss]: https://www.npmjs.com/package/@extra-wordnet.english/nouns.nogloss
 [nogloss.min]: https://www.npmjs.com/package/@extra-wordnet.english/nouns.nogloss.min
