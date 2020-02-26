@@ -1,5 +1,5 @@
 Adverb data of [English WordNet] as [Map].
-> Other formats: [min], [nogloss], [nogloss.min].
+> Formats: [default], [min], [nogloss], [nogloss.min].
 
 ```javascript
 const ADVERBS = require('@extra-wordnet.english/adverbs');
@@ -76,6 +76,7 @@ ADVERBS.get(520033);
 
 [English WordNet]: https://https://www.npmjs.com/package/extra-wordnet.english
 [Map]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map
+[default]: https://www.npmjs.com/package/@extra-wordnet.english/adverbs
 [min]: https://www.npmjs.com/package/@extra-wordnet.english/adverbs.min
 [nogloss]: https://www.npmjs.com/package/@extra-wordnet.english/adverbs.nogloss
 [nogloss.min]: https://www.npmjs.com/package/@extra-wordnet.english/adverbs.nogloss.min
