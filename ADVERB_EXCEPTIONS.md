@@ -1,5 +1,5 @@
 Adverb exceptions of [English WordNet] as [Map].
-> Formats: [default], [min].
+> Formats: [default], [min], [lists], [lists.min].
 
 ```javascript
 const ADVERB_EXCEPTIONS = require('@extra-wordnet.english/adverb-exceptions');
@@ -23,4 +23,6 @@ ADVERB_EXCEPTIONS.get('further');
 [Map]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map
 [default]: https://www.npmjs.com/package/@extra-wordnet.english/adverb-exceptions
 [min]: https://www.npmjs.com/package/@extra-wordnet.english/adverb-exceptions.min
+[lists]: https://www.npmjs.com/package/@extra-wordnet.english/adverb-exceptions.lists
+[lists.min]: https://www.npmjs.com/package/@extra-wordnet.english/adverb-exceptions.lists.min
 [WordNet]: https://wordnet.princeton.edu/wordnet/
