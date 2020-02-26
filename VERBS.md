@@ -1,5 +1,5 @@
 Verb data of [English WordNet] as [Map].
-> Other formats: [min], [nogloss], [nogloss.min].
+> Formats: [default], [min], [nogloss], [nogloss.min].
 
 ```javascript
 const VERBS = require('@extra-wordnet.english/verbs');
@@ -192,6 +192,7 @@ VERBS.get(2778268);
 
 [English WordNet]: https://https://www.npmjs.com/package/extra-wordnet.english
 [Map]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map
+[default]: https://www.npmjs.com/package/@extra-wordnet.english/verbs
 [min]: https://www.npmjs.com/package/@extra-wordnet.english/verbs.min
 [nogloss]: https://www.npmjs.com/package/@extra-wordnet.english/verbs.nogloss
 [nogloss.min]: https://www.npmjs.com/package/@extra-wordnet.english/verbs.nogloss.min
