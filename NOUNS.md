@@ -1,4 +1,4 @@
-Noun data of [English WordNet] as [map].
+Noun data of [English WordNet] as [Map].
 > Other formats: [min], [nogloss], [nogloss.min].
 
 ```javascript
@@ -105,8 +105,13 @@ NOUNS.get(15325294);
 // gloss: 'the day in 2001 when Arab suicide bombers hijacked United States airliners and used them as bombs' }
 ```
 
+### references
 
-[English WordNet]: https://wordnet.princeton.edu/wordnet/
-[map]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map
-[wordnet-noundatamap.nogloss]: https://www.npmjs.com/package/wordnet-noundatamap.nogloss
-[wordnet-noundatamap.min]: https://www.npmjs.com/package/wordnet-noundatamap.min
+- Princeton University "About WordNet." [WordNet]. Princeton University. 2010. 
+
+[English WordNet]: https://https://www.npmjs.com/package/extra-wordnet.english
+[Map]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map
+[min]: https://www.npmjs.com/package/@extra-wordnet.english/nouns.min
+[nogloss]: https://www.npmjs.com/package/@extra-wordnet.english/nouns.nogloss
+[nogloss.min]: https://www.npmjs.com/package/@extra-wordnet.english/nouns.nogloss.min
+[WordNet]: https://wordnet.princeton.edu/wordnet/
