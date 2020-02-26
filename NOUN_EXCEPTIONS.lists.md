@@ -26,4 +26,6 @@ console.log(NOUN_EXCEPTIONS[0][700], '=>', NOUN_EXCEPTIONS[1][700]);
 [Lists]: https://www.npmjs.com/package/@extra-lists/is
 [default]: https://www.npmjs.com/package/@extra-wordnet.english/noun-exceptions.lists
 [min]: https://www.npmjs.com/package/@extra-wordnet.english/noun-exceptions.lists.min
+[lists]: https://www.npmjs.com/package/@extra-wordnet.english/noun-exceptions.lists
+[lists.min]: https://www.npmjs.com/package/@extra-wordnet.english/noun-exceptions.lists.min
 [WordNet]: https://wordnet.princeton.edu/wordnet/
