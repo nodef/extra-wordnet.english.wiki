@@ -23,4 +23,6 @@ console.log(ADJECTIVE_EXCEPTIONS[0][45], '=>', ADJECTIVE_EXCEPTIONS[1][45]);
 [Lists]: https://www.npmjs.com/package/@extra-lists/is
 [default]: https://www.npmjs.com/package/@extra-wordnet.english/adjective-exceptions.lists
 [min]: https://www.npmjs.com/package/@extra-wordnet.english/adjective-exceptions.lists.min
+[lists]: https://www.npmjs.com/package/@extra-wordnet.english/adjective-exceptions.lists
+[lists.min]: https://www.npmjs.com/package/@extra-wordnet.english/adjective-exceptions.lists.min
 [WordNet]: https://wordnet.princeton.edu/wordnet/
