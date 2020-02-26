@@ -1,5 +1,5 @@
 Noun exceptions of [English WordNet] as [Map].
-> Formats: [default], [min].
+> Formats: [default], [min], [lists], [lists.min].
 
 ```javascript
 const NOUN_EXCEPTIONS = require('@extra-wordnet.english/noun-exceptions');
