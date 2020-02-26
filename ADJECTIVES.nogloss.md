@@ -38,8 +38,7 @@ ADJECTIVES.get(1740);
 //        synset_offset: 2098,
 //        pos: 'a',
 //        source: 1,
-//        target: 1 } ],
-//   gloss: '(usually followed by `to\') having the necessary means or skill or know-how or authority to do something; "able to swim"; "she was able to program her computer"; "we were at last able to buy a car"; "able to get a grant for the project"' }
+//        target: 1 } ] }
 
 ADJECTIVES.get(2098);
 // { lex_filenum: 0,
@@ -57,8 +56,7 @@ ADJECTIVES.get(2098);
 //        synset_offset: 1740,
 //        pos: 'a',
 //        source: 1,
-//        target: 1 } ],
-//   gloss: '(usually followed by `to\') not having the necessary means or skill or know-how; "unable to get to town without a car"; "unable to obtain funds"' }
+//        target: 1 } ] }
 
 ADJECTIVES.get(3167317);
 // { lex_filenum: 44,
@@ -76,8 +74,7 @@ ADJECTIVES.get(3167317);
 //        synset_offset: 539651,
 //        pos: 'v',
 //        source: 1,
-//        target: 1 } ],
-//   gloss: 'not converted into soap; "unsaponified fat"' }
+//        target: 1 } ] }
 ```
 
 ### references
