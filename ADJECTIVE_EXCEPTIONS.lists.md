@@ -1,5 +1,5 @@
 Adjective exceptions of [English WordNet] as [Lists].
-> Formats: [default], [min].
+> Formats: [default], [min], [lists], [lists.min].
 
 ```javascript
 const ADJECTIVE_EXCEPTIONS = require('@extra-wordnet.english/adjective-exceptions.lists');
